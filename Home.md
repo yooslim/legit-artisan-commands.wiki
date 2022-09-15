@@ -18,11 +18,10 @@ A few steps to put this in place.
 `php artisan vendor:publish --provider="YOoSlim\LegitArtisanCommands\Providers\LegitCommandsServiceProvider"`
 
 ### Edit configuration file
-**Token lifetime**: The console token lifetime in seconds.
-**Token size**: The number of caracters to be generated (must be less than 255).
-
-**Environments to be ignored**: No need to waste our time with authentication in local environments, so it possible to ignore a set of environments.
-**User model relationship**: The model name (namespace included) of the user entity.
+* **Token lifetime**: The console token lifetime in seconds.
+* **Token size**: The number of caracters to be generated (must be less than 255).
+* **Environments to be ignored**: No need to waste our time with authentication in local environments, so it possible to ignore a set of environments.
+* **User model relationship**: The model name (namespace included) of the user entity.
 
 ### Run migrations
 `php artisan migrate`
